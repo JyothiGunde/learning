@@ -39,5 +39,5 @@ resource "aws_iam_policy" "mypolicy" {
 
 resource "aws_iam_role_policy_attachment" "attach_policy" {
 	role = aws_iam_role.myrole.name
-	poilcy_arn = aws_iam_policy.mypolicy.arn
+	policy_arn = aws_iam_policy.mypolicy.arn
 }
